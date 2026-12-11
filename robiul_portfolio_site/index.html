@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <meta name="description" content="Robiul Hasan Rayhan — Web Developer. Explore skills, the ShopSense IoT project, and contact details.">
+  <title>Robiul Hasan Rayhan | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Robiul Hasan Rayhan home">
+      <span class="brand-code">&lt;/&gt;</span>
+      <span class="brand-copy"><strong>Robiul Hasan Rayhan</strong><small>Web Developer</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="main-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-button" href="#contact"><span>↧</span> Let's Connect</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-dots dots-left" aria-hidden="true"></div>
+      <div class="hero-dots dots-right" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <span class="hello-pill"><span>👋</span> Hello, I'm</span>
+        <h1>Robiul Hasan Rayhan</h1>
+        <h2>Web Developer</h2>
+        <p class="intro">I build digital experiences with <b class="cyan">HTML, CSS</b>, and <b class="lime">JavaScript</b> — creating clean, responsive, and user-friendly web applications.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects"><span>&lt;/&gt;</span> View Projects <b>→</b></a>
+          <a class="btn btn-outline" href="#about"><span class="user-icon">♙</span> About Me</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-backlight"></div>
+        <div class="photo-frame">
+          <img src="assets/profile.jpg" alt="Robiul Hasan Rayhan — original formal portrait">
+        </div>
+      </div>
+      <div class="wave wave-left" aria-hidden="true"></div>
+      <div class="wave wave-right" aria-hidden="true"></div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-title">
+        <span class="title-icon">&lt;/&gt;</span>
+        <h2>My Skills</h2>
+      </div>
+      <p class="section-subtitle">The core web technologies I use to build modern and responsive web applications.</p>
+      <div class="skills-grid">
+        <article class="skill-card html-card">
+          <div class="skill-logo html-logo">5</div>
+          <div><h3>HTML</h3><p>Structure the web with<br>clean and semantic markup.</p></div>
+        </article>
+        <article class="skill-card css-card">
+          <div class="skill-logo css-logo">3</div>
+          <div><h3>CSS</h3><p>Style and design modern,<br>responsive interfaces.</p></div>
+        </article>
+        <article class="skill-card js-card">
+          <div class="skill-logo js-logo">JS</div>
+          <div><h3>JavaScript</h3><p>Add interactivity and build<br>dynamic web experiences.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-title">
+        <span class="title-icon rocket">➤</span>
+        <h2>Featured Project</h2>
+      </div>
+      <article class="project-card">
+        <div class="project-graphic">
+          <img src="assets/shopsense.svg" alt="ShopSense ESP32 smart shop monitoring system illustration">
+        </div>
+        <div class="project-content">
+          <div class="project-heading">
+            <h3>ShopSense</h3>
+            <span class="project-type">▤ IoT Project</span>
+          </div>
+          <p>An ESP32-based IoT system for smart shop security and environmental monitoring, featuring RFID access control, intrusion and gas detection, temperature tracking, OLED/Wi-Fi monitoring, and offline alerts.</p>
+          <div class="tags">
+            <span>ESP32</span><span>IoT</span><span>RFID</span><span>Security</span><span>Environmental Monitoring</span>
+          </div>
+        </div>
+        <div class="project-action">
+          <a href="mailto:rayhan1119025@gmail.com?subject=ShopSense%20Project%20Enquiry">↗ <span>Ask About Project</span> →</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-title">
+        <span class="title-icon paper-plane">➤</span>
+        <h2>Contact Me</h2>
+      </div>
+      <p class="section-subtitle">Let's connect! Feel free to reach out for collaborations, opportunities, or just to say hello.</p>
+      <div class="contact-grid">
+        <a class="contact-card email-card" href="mailto:rayhan1119025@gmail.com">
+          <span class="contact-icon">✉</span>
+          <span><small>Email</small><strong>rayhan1119025@gmail.com</strong></span>
+        </a>
+        <a class="contact-card github-card" href="https://github.com/Rayhan1119025" target="_blank" rel="noopener noreferrer">
+          <span class="github-icon">●</span>
+          <span><small>GitHub</small><strong>github.com/Rayhan1119025</strong></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Robiul Hasan Rayhan. All rights reserved.</p>
+    <div><a href="#about">About</a><i>|</i><a href="#skills">Skills</a><i>|</i><a href="#projects">Projects</a><i>|</i><a href="#contact">Contact</a></div>
+  </footer>
+</body>
+</html>
