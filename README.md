@@ -15,6 +15,14 @@ A responsive personal portfolio based on the selected dark-neon design reference
 - Skills: HTML, CSS, JavaScript
 - Email: rayhan1119025@gmail.com
 - GitHub: https://github.com/Rayhan1119025
+- University: Bangladesh Army International University of Science and Technology
+- Department: CSE
+- Degree: BSc
+- Academic session: Fall 2026
+- Current CGPA: 3.36
+- SSC: 2021 — GPA 5.00
+- HSC: 2023 — GPA 4.68
+- Career goal: Software Engineer
 - Featured project: ShopSense — ESP32-based IoT system for smart shop security and environmental monitoring.
 
 ## Preview locally
@@ -41,4 +49,4 @@ https://rayhan1119025.github.io/
 Edit files in VS Code, save them, and upload/commit the changed files to the same GitHub repository. GitHub Pages republishes automatically.
 
 ## Before sharing
-The top navigation's "Let's Connect" button and the ShopSense "Ask About Project" link are functional. Add a CV PDF later if you want a real CV download button. No LinkedIn link was supplied, so it is not displayed.
+The About navigation link and hero "About Me" button scroll to the new About Me section, which includes university, department, degree, academic session, CGPA, SSC/HSC results, and career goal. The top navigation's "Let's Connect" button and the ShopSense "Ask About Project" link are functional. Add a CV PDF later if you want a real CV download button. No LinkedIn link was supplied, so it is not displayed.
